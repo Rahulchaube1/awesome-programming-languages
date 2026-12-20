@@ -132,6 +132,7 @@ then it's place for you. Here you can find interesting programming languages tha
   - Matches C execution speed, occasionally Bolin is faster;
   - Has a more optimal standard library;
   - Compiles 2.5 million lines per second on a laptop (MacBook Air with an M2 chip).
+- [Blyx](https://www.blyx-lang.space/) - Open-source compiled programming language for numerical computing, machine learning, and native applications with a self-hosted x86-64 compiler, bytecode VM, and WebAssembly playground.
 - [Boo](https://github.com/boo-lang/boo) - Boo is an object-oriented, statically typed, general-purpose programming language that seeks to make use of the Common Language Infrastructure's support for Unicode, internationalization, and web applications, while using a Python-inspired syntax[2] and a special focus on language and compiler extensibility. Some features of note include type inference, generators, multimethods, optional duck typing, macros, true closures, currying, and first-class functions. 
 - [Borealis](https://github.com/Usbac/borealis) - Borealis is a small, elegant and consistent scripting language. Includes a C-like syntax that's easy to implement.
 - [Boron](https://urlan.sourceforge.net/boron/) - Boron is a scripting language similar to REBOL. The interpreter is a C library which may be copied under the terms of the LGPLv3.
